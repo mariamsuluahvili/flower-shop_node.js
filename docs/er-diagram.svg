@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 650" font-family="Helvetica, Arial, sans-serif">
+<rect width="970" height="650" fill="#fff5f8"/>
+<path d="M420 224 V262 H180 V300" fill="none" stroke="#e64980" stroke-width="2"/>
+<text x="428" y="244" fill="#b0245a" font-size="13" font-weight="700" >1</text><text x="188" y="290" fill="#b0245a" font-size="13" font-weight="700" >N</text><text x="300" y="254" fill="#a8576f" font-size="12" font-style="italic" text-anchor="middle">lists</text>
+<path d="M560 224 V262 H790 V300" fill="none" stroke="#e64980" stroke-width="2"/>
+<text x="568" y="244" fill="#b0245a" font-size="13" font-weight="700" >1</text><text x="798" y="290" fill="#b0245a" font-size="13" font-weight="700" >N</text><text x="675" y="254" fill="#a8576f" font-size="12" font-style="italic" text-anchor="middle">buys (buyer)</text>
+<path d="M620 90 H900 V300" fill="none" stroke="#e64980" stroke-width="2"/>
+<text x="630" y="82" fill="#b0245a" font-size="13" font-weight="700" >1</text><text x="908" y="290" fill="#b0245a" font-size="13" font-weight="700" >N</text><text x="765" y="82" fill="#a8576f" font-size="12" font-style="italic" text-anchor="middle">sells (seller)</text>
+<path d="M330 430 H640" fill="none" stroke="#e64980" stroke-width="2"/>
+<text x="338" y="422" fill="#b0245a" font-size="13" font-weight="700" >1</text><text x="632" y="422" fill="#b0245a" font-size="13" font-weight="700" text-anchor="end">0..1</text><text x="485" y="422" fill="#a8576f" font-size="12" font-style="italic" text-anchor="middle">is sold in</text>
+<rect x="340" y="30" width="280" height="194" rx="10" fill="#ffffff" stroke="#e64980" stroke-width="2"/>
+<path d="M340 68 V40 a10 10 0 0 1 10 -10 H610 a10 10 0 0 1 10 10 V68 Z" fill="#d6336c"/>
+<text x="480" y="55" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">User</text>
+<text x="354" y="86" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">_id</text>
+<text x="470" y="86" fill="#a8576f" font-size="12">ObjectId</text>
+<text x="606" y="86" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">PK</text>
+<rect x="341" y="94" width="278" height="26" fill="#fff0f6"/>
+<text x="354" y="112" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">pseudo</text>
+<text x="470" y="112" fill="#a8576f" font-size="12">String</text>
+<text x="606" y="112" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">UQ</text>
+<text x="354" y="138" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">email</text>
+<text x="470" y="138" fill="#a8576f" font-size="12">String</text>
+<text x="606" y="138" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">UQ</text>
+<rect x="341" y="146" width="278" height="26" fill="#fff0f6"/>
+<text x="354" y="164" fill="#5c2a3a" font-size="13" font-family="monospace">password</text>
+<text x="470" y="164" fill="#a8576f" font-size="12">String (hash)</text>
+<text x="606" y="164" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<text x="354" y="190" fill="#5c2a3a" font-size="13" font-family="monospace">createdAt</text>
+<text x="470" y="190" fill="#a8576f" font-size="12">Date</text>
+<text x="606" y="190" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<rect x="341" y="198" width="278" height="26" fill="#fff0f6"/>
+<text x="354" y="216" fill="#5c2a3a" font-size="13" font-family="monospace">updatedAt</text>
+<text x="470" y="216" fill="#a8576f" font-size="12">Date</text>
+<text x="606" y="216" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<rect x="30" y="300" width="300" height="298" rx="10" fill="#ffffff" stroke="#e64980" stroke-width="2"/>
+<path d="M30 338 V310 a10 10 0 0 1 10 -10 H320 a10 10 0 0 1 10 10 V338 Z" fill="#d6336c"/>
+<text x="180" y="325" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">Flower</text>
+<text x="44" y="356" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">_id</text>
+<text x="160" y="356" fill="#a8576f" font-size="12">ObjectId</text>
+<text x="316" y="356" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">PK</text>
+<rect x="31" y="364" width="298" height="26" fill="#fff0f6"/>
+<text x="44" y="382" fill="#5c2a3a" font-size="13" font-family="monospace">title</text>
+<text x="160" y="382" fill="#a8576f" font-size="12">String</text>
+<text x="316" y="382" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<text x="44" y="408" fill="#5c2a3a" font-size="13" font-family="monospace">description</text>
+<text x="160" y="408" fill="#a8576f" font-size="12">String</text>
+<text x="316" y="408" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<rect x="31" y="416" width="298" height="26" fill="#fff0f6"/>
+<text x="44" y="434" fill="#5c2a3a" font-size="13" font-family="monospace">category</text>
+<text x="160" y="434" fill="#a8576f" font-size="12">enum</text>
+<text x="316" y="434" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<text x="44" y="460" fill="#5c2a3a" font-size="13" font-family="monospace">color</text>
+<text x="160" y="460" fill="#a8576f" font-size="12">enum</text>
+<text x="316" y="460" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<rect x="31" y="468" width="298" height="26" fill="#fff0f6"/>
+<text x="44" y="486" fill="#5c2a3a" font-size="13" font-family="monospace">price</text>
+<text x="160" y="486" fill="#a8576f" font-size="12">Number</text>
+<text x="316" y="486" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<text x="44" y="512" fill="#5c2a3a" font-size="13" font-family="monospace">status</text>
+<text x="160" y="512" fill="#a8576f" font-size="12">for_sale | sold</text>
+<text x="316" y="512" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<rect x="31" y="520" width="298" height="26" fill="#fff0f6"/>
+<text x="44" y="538" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">seller</text>
+<text x="160" y="538" fill="#a8576f" font-size="12">ObjectId</text>
+<text x="316" y="538" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">FK</text>
+<text x="44" y="564" fill="#5c2a3a" font-size="13" font-family="monospace">createdAt</text>
+<text x="160" y="564" fill="#a8576f" font-size="12">Date</text>
+<text x="316" y="564" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<rect x="31" y="572" width="298" height="26" fill="#fff0f6"/>
+<text x="44" y="590" fill="#5c2a3a" font-size="13" font-family="monospace">updatedAt</text>
+<text x="160" y="590" fill="#a8576f" font-size="12">Date</text>
+<text x="316" y="590" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<rect x="640" y="300" width="300" height="220" rx="10" fill="#ffffff" stroke="#e64980" stroke-width="2"/>
+<path d="M640 338 V310 a10 10 0 0 1 10 -10 H930 a10 10 0 0 1 10 10 V338 Z" fill="#d6336c"/>
+<text x="790" y="325" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">Order</text>
+<text x="654" y="356" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">_id</text>
+<text x="770" y="356" fill="#a8576f" font-size="12">ObjectId</text>
+<text x="926" y="356" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">PK</text>
+<rect x="641" y="364" width="298" height="26" fill="#fff0f6"/>
+<text x="654" y="382" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">flower</text>
+<text x="770" y="382" fill="#a8576f" font-size="12">ObjectId</text>
+<text x="926" y="382" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">FK, UQ</text>
+<text x="654" y="408" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">buyer</text>
+<text x="770" y="408" fill="#a8576f" font-size="12">ObjectId</text>
+<text x="926" y="408" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">FK</text>
+<rect x="641" y="416" width="298" height="26" fill="#fff0f6"/>
+<text x="654" y="434" fill="#b0245a" font-size="13" font-family="monospace" font-weight="700">seller</text>
+<text x="770" y="434" fill="#a8576f" font-size="12">ObjectId</text>
+<text x="926" y="434" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end">FK</text>
+<text x="654" y="460" fill="#5c2a3a" font-size="13" font-family="monospace">price</text>
+<text x="770" y="460" fill="#a8576f" font-size="12">Number</text>
+<text x="926" y="460" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<rect x="641" y="468" width="298" height="26" fill="#fff0f6"/>
+<text x="654" y="486" fill="#5c2a3a" font-size="13" font-family="monospace">createdAt</text>
+<text x="770" y="486" fill="#a8576f" font-size="12">Date</text>
+<text x="926" y="486" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<text x="654" y="512" fill="#5c2a3a" font-size="13" font-family="monospace">updatedAt</text>
+<text x="770" y="512" fill="#a8576f" font-size="12">Date</text>
+<text x="926" y="512" fill="#b0245a" font-size="11" font-weight="700" text-anchor="end"></text>
+<text x="485" y="632" text-anchor="middle" fill="#a8576f" font-size="12">PK primary key · FK foreign key (ObjectId reference) · UQ unique</text>
+</svg>
