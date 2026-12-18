@@ -1,0 +1,8 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/auth/register
+method: POST
+body:
+  type: json
+  content: '{"pseudo":"a","email":"nope","password":"123"}'
+order: 3000
