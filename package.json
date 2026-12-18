@@ -1,0 +1,26 @@
+{
+  "name": "flower-shop-api",
+  "version": "1.0.0",
+  "description": "REST API for a flower shop marketplace",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "contributors": [
+    "Mariam Ptskilishvili",
+    "Mariam Suluashvili"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.4",
+    "zod": "^3.25.76"
+  }
+}
